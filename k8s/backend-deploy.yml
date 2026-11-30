@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: chun108/board-backend:07dd4cb
+        image: chun108/board-backend:82bfe9f
         ports:
         - containerPort: 5000
         envFrom:
