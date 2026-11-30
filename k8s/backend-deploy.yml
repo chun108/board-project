@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: chun108/board-backend:v1
+        image: chun108/board-backend:e5ef12e
         ports:
         - containerPort: 5000    # ← gunicorn 0.0.0.0:5000
         envFrom:
