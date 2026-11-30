@@ -4,9 +4,13 @@ metadata:
   name: backend
 spec:
   replicas: 2
+  revisionHistoryLimit: 1
+  revisionHistoryLimit: 1
+  revisionHistoryLimit: 1
+  revisionHistoryLimit: 1
   selector:
     matchLabels:
-      app: backend               # 
+      app: backend
   template:
     metadata:
       labels:
@@ -16,10 +20,10 @@ spec:
       - name: backend
         image: chun108/board-backend:c9f07de
         ports:
-        - containerPort: 5000    # ← gunicorn 0.0.0.0:5000
+        - containerPort: 5000
         envFrom:
         - secretRef:
-            name: db-secret      #
+            name: db-secret
         readinessProbe:         
           httpGet:
             path: /api/health
