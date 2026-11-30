@@ -46,7 +46,7 @@ async function loadPosts(){
   document.getElementById('list').innerHTML = posts.map(p => `
     <div class="card">
       <h3>${esc(p.title)}</h3>
-      <div class="meta">#${p.id} · ${esc(p.created_at)}</div>
+      <div class="meta">No.${p.id} · ${esc(p.created_at)}</div>
       <p>${esc(p.content)}</p>
       <button onclick="editPost(${p.id})">수정</button>
       <button onclick="deletePost(${p.id})">삭제</button>
