@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: chun108/board-frontend:bf9607a
+        image: chun108/board-frontend:dd0270f
         ports:
         - containerPort: 80
         readinessProbe:
